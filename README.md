@@ -24,7 +24,7 @@ docs/
 └── productivity/    # one page per productivity skill
 ```
 
-A skill lives at `skills/<bucket>/<skill-name>/SKILL.md`, with its reference files and scripts beside it. The rules for maintaining the repo are in [CLAUDE.md](./CLAUDE.md).
+A skill lives at `skills/<bucket>/<skill-name>/SKILL.md`, with its reference files and scripts beside it. The rules for maintaining the repo are in [AGENTS.md](./AGENTS.md) (`CLAUDE.md` links there).
 
 ## Reference
 
