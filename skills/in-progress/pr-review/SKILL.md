@@ -59,8 +59,9 @@ Done when Standards and Spec have each reported under their own heading.
 
 ## 3. Settle the verdict
 
-Label every finding **blocking** or **comment**. A finding blocks when it is a defect shown on real data, or very likely to hit it; a check that fails because of this diff is one. These are comments:
+Label every finding **blocking** or **comment**. A finding blocks when it is a defect shown on real data, or very likely to hit it. A check that fails because of this diff blocks only when the failure points at such a defect (a red test that shows broken behaviour), or when the check is not required on `<base>`, so nothing else stops the merge. These are comments:
 
+- a required check that fails without a defect behind it (type, lint, format): name the fix. GitHub holds the merge until the check is green, so the approval stays safe. List the required checks with `gh api repos/<owner/repo>/rules/branches/<base> --jq '.[] | select(.type=="required_status_checks") | .parameters.required_status_checks[].context'`
 - unmeasured edge cases ("only if the head changes twice in one request")
 - changes an earlier reviewer asked for that the PR body documents
 - standards points and smells
