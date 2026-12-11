@@ -51,7 +51,7 @@ git -C <scratchpad>/wt-<N> diff --numstat origin/<base>...HEAD -- . <test exclud
 ```
 
 - **Under 30 lines:** run both axes inline, Standards then Spec. Sub-agents would cost ~250k tokens to read a diff you already hold.
-- **30 lines or more:** with a `code-review` skill installed (in your skill list, or `.claude/skills/code-review/` in the worktree), invoke it from the worktree with fixed point `origin/<base>`. Without one, run the axes as two parallel sub-agents.
+- **30 lines or more:** run the axes as two parallel sub-agents. Not through a `code-review` skill: its briefs lack Standards (c), Spec (d) and the linked tickets.
 
 The inline path and the sub-agent path both take their briefs from [references/two-axis.md](references/two-axis.md).
 
