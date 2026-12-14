@@ -68,7 +68,7 @@ Label every finding **blocking**, **decision** or **comment**. A finding blocks 
 
 A finding on amounts or stored data, or one that contradicts a claim in the PR body, is **measured** before it is labelled: a red test in `<scratchpad>/wt-<N>` (the scratch-worktree recipe in memory runs one test class there), or hand the PR to `deep-review` for its [verify] lens. How common the triggering data is gets checked in the code that writes it, not assumed. A finding that cannot be measured keeps "not measured" next to it in the chat report.
 
-Read the review history, the check states and the QA status (if set) before you call anything blocking. A PR that QA tested and that went through review rounds defaults to **approve with comments**.
+Read the review history, the check states and the QA status (if set) before you call anything blocking. A PR that QA tested and that went through review rounds defaults to **approve with comments**, unless a decision is open: QA and earlier reviewers test what the PR body claims, not whether the ticket asked for it.
 
 `reviews` holds only the summaries; the conversation lives in the inline threads and PR comments:
 
